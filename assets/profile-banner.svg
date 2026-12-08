@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Fatebile, computer vision and embedded systems">
+<defs><linearGradient id="bg"><stop stop-color="#101a2e"/><stop offset="1" stop-color="#102e41"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#86c5cf" stroke-opacity=".11"/></pattern></defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/><rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<g font-family="monospace"><text x="58" y="76" font-size="21" fill="#7ce5d4">ABDIFATAH ABDI BILE</text><text x="54" y="163" font-size="81" font-weight="bold" fill="#f3faff">Fatebile</text><text x="59" y="218" font-size="23" fill="#c9dfe7">Computer vision / Embedded systems</text><text x="59" y="256" font-size="17" fill="#9bb8ca">Jilin University · Computer Science</text></g>
+<g fill="none" stroke="#62ddcc" stroke-width="2"><path d="M822 92V59h40m207 0h40v33m0 113v33h-40m-207 0h-40v-33"/><path d="M965 73l80 47v61l-80 46-80-46v-61zM885 120l80 46 80-46m-80 46v61m0-154v63m-80 45l80-45 80 45" opacity=".8"/><circle cx="965" cy="146" r="100" opacity=".28"/></g>
+<rect x="967" y="123" width="47" height="39" fill="none" stroke="#ffc786" stroke-width="3"/><circle cx="990" cy="143" r="4" fill="#ffc786"/></svg>
